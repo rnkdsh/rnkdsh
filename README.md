@@ -33,9 +33,9 @@ I'm a software engineer from India, shipping apps since 2017. I cut my teeth on 
 #### 📬 Fresh from React Weekly
 
 <!-- REACT-WEEKLY:START -->
+- [Issue #50: Next.js 16.5, React Native 0.89, and Storybook 11](https://react-weekly.dev/newsletter/50) <sub>· Dec 13, 2026</sub>
 - [Issue #49: Mobile-First Workflows, Vite 8.4, and Modern CSS](https://react-weekly.dev/newsletter/49) <sub>· Dec 6, 2026</sub>
 - [Issue #48: Scaling React Native, Modern CSS, and Accessible AI Interfaces](https://react-weekly.dev/newsletter/48) <sub>· Nov 29, 2026</sub>
-- [Issue #47: Stable View Transitions, Reanimated 4.8, and Modern Framework Trade-offs](https://react-weekly.dev/newsletter/47) <sub>· Nov 22, 2026</sub>
 
 <!-- REACT-WEEKLY:END -->
 
