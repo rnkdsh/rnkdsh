@@ -33,9 +33,9 @@ I'm a software engineer from India, shipping apps since 2017. I cut my teeth on 
 #### 📬 Fresh from React Weekly
 
 <!-- REACT-WEEKLY:START -->
+- [Issue #51: Turbopack Roadmap, TanStack Hotkeys 1.0, and Native Audio Architecture](https://react-weekly.dev/newsletter/51) <sub>· Dec 20, 2026</sub>
 - [Issue #50: Next.js 16.5, React Native 0.89, and Storybook 11](https://react-weekly.dev/newsletter/50) <sub>· Dec 13, 2026</sub>
 - [Issue #49: Mobile-First Workflows, Vite 8.4, and Modern CSS](https://react-weekly.dev/newsletter/49) <sub>· Dec 6, 2026</sub>
-- [Issue #48: Scaling React Native, Modern CSS, and Accessible AI Interfaces](https://react-weekly.dev/newsletter/48) <sub>· Nov 29, 2026</sub>
 
 <!-- REACT-WEEKLY:END -->
 
